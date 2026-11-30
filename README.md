@@ -8,7 +8,8 @@ I developed this protocol during InUtero and INNERSPACE development so a fresh c
 | --- | --- |
 | **1 · How to create a General Order** | How to plan the stack, develop modules, and derive the standing procedure. This is the document you are reading. |
 | **2 · [Example General Order](GENERAL_ORDER.md)** | The stack cadence and standing procedure for implementation, delivery, verification, and handoff. |
-| **3 · [Example Working Order](WORKING_ORDER.md)** | The current assignment, verified starting point, acceptance gate, and next action. |
+| **3 · [Working Order](WORKING_ORDER.md)** | The current public documentation assignment, checkpoint scope and exact next boundary. |
+| **4 · [Classic and Codex Local execution methods](EXECUTION_METHODS.md)** | A sanitized side-by-side account of the two observed execution methods under the same production process. |
 
 ## Start with the A–Z stack plan
 
@@ -23,4 +24,10 @@ I developed this protocol during InUtero and INNERSPACE development so a fresh c
 
 Pick a feature that crosses a module boundary. Record the last verified commit and one acceptance check. Give the General Order and Working Order to a fresh chat. Ask it to verify local and remote Git, read the evidence, and identify the next action before editing anything. If it still needs you to retell the assignment, improve the documents where the information was missing.
 
-The examples use a Houston engineering scenario, with private paths, evidence links, and source omitted. This is one project’s protocol. If you adapt it, credit the original approach to Kyle Daniel Webster and describe what you changed for your own stack.
+The examples and execution-method comparison omit private paths, evidence links, and source. This is one project’s protocol. If you adapt it, credit the original approach to Kyle Daniel Webster and describe what you changed for your own stack.
+
+## Classic-to-Codex continuity
+
+The November 29, 2026 [execution-method record](EXECUTION_METHODS.md) explains how a production workflow continued from owner-executed remote handoffs into authorized local execution without changing its governing orders, source authority or acceptance gates. It also records the owner-elevated PowerShell method for operations requiring an administrator token and preserves ZIP portability for independent review and recovery.
+
+This repository documents observed practice. It is not a claim that an assistant has unrestricted access, can elevate itself, independently accept a product, or introduced a universally novel engineering method. Private implementation, credentials and production evidence remain outside this public repository.
